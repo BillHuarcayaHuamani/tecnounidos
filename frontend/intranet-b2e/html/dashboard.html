@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel | TecnoUnidos Intranet</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="dashboard">
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+<div class="layout">
+<aside id="side" class="side"></aside>
+<div class="content">
+<div id="top" class="top"></div>
+<main id="main" tabindex="-1">
+<div class="ph"><div><h1 data-i18n="d_title">Panel de control</h1><p data-i18n="d_sub">Resumen del almacén</p></div>
+  <a class="btn" href="producto.html">＋ <span data-i18n="n_new">Nuevo producto</span></a></div>
+<div class="kpis" id="kpis"></div>
+<div class="grid2">
+  <section class="panel"><h2 data-i18n="d_cat">Unidades en stock por categoría</h2><div id="bars"></div></section>
+  <section class="panel"><h2 data-i18n="d_alert">Productos por reponer</h2><div id="alerts" class="tw"></div></section>
+</div>
+<section class="panel"><h2 data-i18n="d_recent">Pedidos recientes</h2><div id="recent" class="tw"></div></section>
+</main>
+</div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/dashboard.js"></script>
+<script src="../js/voz.js" data-app="intranet"></script>
+</body>
+</html>

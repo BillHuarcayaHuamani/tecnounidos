@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TecnoUnidos S.A. | Portal del empleado</title>
+  <link rel="stylesheet" href="../css/Styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+
+  <div class="topbar">
+    <div class="wrap bar">
+      <span data-i18n="shipping">Atención de solicitudes internas en 24 horas</span>
+      <div class="tools" role="group" aria-label="Opciones de accesibilidad e idioma">
+        <button id="btnLang" class="tool" lang="qu" aria-pressed="false"
+          title="Cambiar idioma a quechua / Cambiar a español">🌐 Runasimi (Quechua)</button>
+        <button id="btnContrast" class="tool" aria-pressed="false" data-i18n="contrast">Alto contraste</button>
+        <button id="btnText" class="tool" aria-pressed="false" data-i18n="bigtext">Texto grande</button>
+        <button id="btnVoice" class="tool" aria-pressed="false" data-i18n="voice">Narración</button>
+        <button id="btnHaptic" class="tool" aria-pressed="true" data-i18n="haptic">Vibración</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="head">
+    <div class="wrap hrow">
+      <a href="#" class="logo" aria-label="TecnoUnidos S.A. inicio"><span aria-hidden="true">▣</span>
+        Tecno<b>Unidos</b></a>
+      <form class="search" id="searchForm" role="search" aria-label="Buscar productos">
+        <label for="q" class="sr">Buscar productos</label>
+        <input id="q" type="search" autocomplete="off" data-i18n-ph="ph"
+          placeholder="Busca por descripción, modelo o lenguaje cotidiano...">
+        <button type="button" class="mic" id="micQ" aria-pressed="false" aria-label="Buscar por voz (dictado)" title="Buscar por voz"><span aria-hidden="true">🎤</span></button>
+        <button type="submit" id="btnSearch" data-i18n="search">Buscar</button>
+      </form>
+      <nav class="acts" aria-label="Cuenta y carrito">
+        <a href="login.html" data-i18n="login">Iniciar sesión</a>
+        <a href="account.html" data-i18n="account">Mi cuenta</a>
+        <a href="solicitudes.html" id="lnkSol" data-i18n="s_title" hidden>Mis solicitudes</a>
+      <a href="ar.html" data-i18n="ar_nav">Ver en 3D / AR</a>
+      <a href="cart.html" id="cartLink"><span data-i18n="cart">Solicitud</span> <span class="count" id="cartCount"
+            aria-live="polite">0</span></a>
+      </nav>
+    </div>
+    <nav class="cats wrap" aria-label="Categorías">
+      <button class="chip on" data-cat="all" data-i18n="c_all">Todo</button>
+      <button class="chip" data-cat="repuestos" data-i18n="c_rep">Repuestos</button>
+      <button class="chip" data-cat="almacenamiento" data-i18n="c_sto">Almacenamiento</button>
+      <button class="chip" data-cat="redes" data-i18n="c_net">Cables y redes</button>
+      <button class="chip" data-cat="perifericos" data-i18n="c_per">Periféricos</button>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="h1">
+      <div>
+        <h1 id="h1" data-i18n="h1">Encuentra tu repuesto como lo nombras</h1>
+        <p data-i18n="sub">Escribe “pantalla para laptop de oficina” y te mostramos el producto correcto.</p>
+        <div class="try" role="group" aria-label="Ejemplos de búsqueda">
+          <button class="chip" data-try="pantalla de repuesto para laptop de oficina">pantalla para laptop</button>
+          <button class="chip" data-try="disco rápido para guardar archivos">disco rápido</button>
+          <button class="chip" data-try="cable para internet">cable para internet</button>
+        </div>
+      </div>
+      <div class="promo" aria-label="Oferta destacada"><span class="badge">-20% OFF</span><strong>SSD 1TB
+          NVMe</strong><span>S/ 319.00 <s>S/ 399.00</s></span></div>
+    </section>
+
+    <section aria-labelledby="rt">
+      <h2 id="rt" data-i18n="popular">Repuestos más solicitados</h2>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <div id="spin" class="spin-box" hidden><span class="spinner" aria-hidden="true"></span><span
+          data-i18n="calc">Calculando similitud de coseno...</span></div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section class="info" aria-label="Beneficios">
+      <div><b data-i18n="b1">Búsqueda inteligente</b><span data-i18n="b1d">Entiende lenguaje cotidiano.</span></div>
+      <div><b data-i18n="b2">Compra sin errores</b><span data-i18n="b2d">Validación y mensajes claros.</span></div>
+      <div><b data-i18n="b3">Accesible para todos</b><span data-i18n="b3d">Contraste, teclado y lectores de
+          pantalla.</span></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">© 2026 TecnoUnidos S.A. · <span data-i18n="proto">Prototipo académico – Interacción Hombre
+        Máquina</span></div>
+  </footer>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <script src="../js/config.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/voz.js" data-app="portal"></script>
+</body>
+
+</html>

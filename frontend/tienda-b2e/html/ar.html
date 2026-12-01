@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ver en 3D y AR | TecnoUnidos S.A.</title>
+<link rel="stylesheet" href="../css/Styles.css">
+<link rel="stylesheet" href="../css/pages.css">
+<!-- Visor 3D y realidad aumentada (Google model-viewer). Requiere internet; la AR en celular requiere HTTPS -->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="main" class="wrap" tabindex="-1">
+  <h1 class="title" data-i18n="ar_title">Ver repuestos en 3D y realidad aumentada</h1>
+  <p class="note" data-i18n="ar_sub">Gira el repuesto, mira sus medidas reales y, desde un celular compatible, colócalo en tu espacio con la cámara.</p>
+  <div class="ar-grid">
+    <section class="panel" aria-labelledby="arPick">
+      <h2 id="arPick" data-i18n="ar_pick">Elige un repuesto</h2>
+      <div id="arList" class="ar-list"></div>
+    </section>
+    <section class="panel" aria-labelledby="arName">
+      <h2 id="arName"></h2>
+      <!-- MODELOS 3D: los archivos .glb están en assets/models/. Para usar modelos reales, reemplázalos con el mismo nombre -->
+      <model-viewer id="mv" camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1.1" interaction-prompt="none"
+        ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto" tabindex="0" alt=""></model-viewer>
+      <div class="ar-controls" role="group" aria-label="Controles del modelo 3D">
+        <button class="btn ghost sm" id="rotL" data-i18n="ar_rotl">⟲ Girar izquierda</button>
+        <button class="btn ghost sm" id="rotR" data-i18n="ar_rotr">⟳ Girar derecha</button>
+        <button class="btn ghost sm" id="zIn" data-i18n="ar_zin">＋ Acercar</button>
+        <button class="btn ghost sm" id="zOut" data-i18n="ar_zout">－ Alejar</button>
+        <button class="btn ghost sm" id="rst" data-i18n="ar_reset">Restablecer vista</button>
+        <button class="btn ghost sm" id="auto" aria-pressed="false" data-i18n="ar_auto">Giro automático</button>
+      </div>
+      <p><button class="btn accent" id="btnAR"><span aria-hidden="true">🥽</span> <span data-i18n="ar_view">Ver en mi espacio (AR)</span></button>
+         <button class="btn" id="arAdd" data-i18n="ar_add">Agregar a la solicitud</button></p>
+      <p id="arMsg" class="status" role="status" aria-live="polite"></p>
+      <dl id="arInfo" class="dl"></dl>
+    </section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/ar.js"></script>
+<script src="../js/voz.js" data-app="portal"></script>
+</body>
+</html>

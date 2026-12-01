@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iniciar sesión | TecnoUnidos Intranet</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="login">
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+<div class="auth">
+  <!-- IMAGEN DE FONDO: cambia la ruta dentro de url('...') por tu imagen (ej. ../assets/img/login-trabajadores.jpg) -->
+  <section class="auth-art" style="--art:url('../assets/img/login-trabajadores.jpg')">
+    <img src="../assets/img/logo.svg" alt="TecnoUnidos S.A.">
+    <h2 data-i18n="art_t">Control del almacén, simple y accesible</h2>
+    <p data-i18n="art_s">Consulta stock, repone repuestos y procesa pedidos.</p>
+  </section>
+  <main id="main" class="auth-card" tabindex="-1">
+    <div id="authTools" class="authtools" role="group" aria-label="Accesibilidad / Idioma"></div>
+    <form id="lf" class="form" novalidate>
+      <h1 data-i18n="l_title">Portal de trabajadores</h1>
+      <p data-i18n="l_sub">Ingresa con tu correo corporativo.</p>
+      <div class="field"><label for="email" data-i18n="f_email">Correo corporativo</label><div class="inp"><input id="email" type="email" data-v="email" required autocomplete="username"><span class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small></div>
+      <div class="field"><label for="pw" data-i18n="f_pw">Contraseña</label><div class="inp"><input id="pw" type="password" required autocomplete="current-password"><span class="st" aria-hidden="true"></span><button type="button" class="pwt" id="pwt" aria-pressed="false" data-i18n="show">Mostrar</button></div><small class="msg" role="alert"></small></div>
+      <button type="submit" class="btn block" data-i18n="enter">Ingresar</button>
+      <p class="note" style="margin-top:1rem" data-i18n="demo"></p>
+    </form>
+  </main>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/login.js"></script>
+<script src="../js/voz.js" data-app="intranet"></script>
+</body>
+</html>

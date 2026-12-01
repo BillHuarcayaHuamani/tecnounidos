@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almacén virtual 3D | TecnoUnidos Intranet</title>
+<link rel="stylesheet" href="../css/styles.css">
+<!-- A-Frame (WebXR): realidad virtual en visor, estéreo en celular o recorrido en pantalla. Requiere internet -->
+<script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+<body data-page="almacen-vr">
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+<div class="layout">
+<aside id="side" class="side"></aside>
+<div class="content">
+<div id="top" class="top"></div>
+<main id="main" tabindex="-1">
+  <div class="ph"><div><h1 data-i18n="v_title">Almacén virtual 3D</h1><p data-i18n="v_sub">Ubica cada repuesto en su estante y recorre el almacén en realidad virtual.</p></div>
+    <button id="btnVR" class="btn"><span aria-hidden="true">🥽</span> <span data-i18n="v_enter">Entrar en modo VR</span></button></div>
+  <p id="vrMsg" class="status" role="status" aria-live="polite"></p>
+  <div class="vr-grid">
+    <section class="panel" aria-labelledby="vrT">
+      <h2 id="vrT" data-i18n="v_view">Vista 3D</h2>
+      <div id="vrBox" role="group" aria-label="Vista 3D del almacén. La misma información está en la lista de productos.">
+        <a-scene embedded vr-mode-ui="enabled: false" cursor="rayOrigin: mouse; fuse: false" raycaster="objects: .sel" loading-screen="enabled: false" renderer="antialias: true">
+          <a-sky color="#dbe7f3"></a-sky>
+          <a-plane rotation="-90 0 0" width="40" height="50" position="0 0 -12" color="#9aa7b5"></a-plane>
+          <a-entity light="type: ambient; intensity: 0.85"></a-entity>
+          <a-entity light="type: directional; intensity: 0.6" position="2 8 4"></a-entity>
+          <a-entity id="mundo"></a-entity>
+          <a-entity id="rig" position="0 0 2.4">
+            <a-camera id="cam" position="0 1.6 0" look-controls="pointerLockEnabled: false">
+              <a-cursor fuse="true" fuse-timeout="1600" raycaster="objects: .sel" color="#ffc72c" radius-inner="0.012" radius-outer="0.02"></a-cursor>
+              <a-entity position="0 -0.4 -1">
+                <a-plane color="#000" opacity="0.7" width="1.7" height="0.3"></a-plane>
+                <a-text id="hudT" value="Apunta a un producto" align="center" width="1.6" color="#fff" position="0 0 0.01"></a-text>
+              </a-entity>
+            </a-camera>
+          </a-entity>
+        </a-scene>
+      </div>
+      <p class="tip" data-i18n="v_help">Escritorio: W A S D o flechas para moverte y arrastra el mouse para mirar. Celular: mueve el teléfono. Visor VR: mira un producto unos segundos para seleccionarlo.</p>
+    </section>
+    <aside class="panel" aria-labelledby="vrL">
+      <h2 id="vrL" data-i18n="v_list">Productos y ubicaciones</h2>
+      <div id="vrInfo" class="note" role="status" aria-live="polite"></div>
+      <div id="vrList"></div>
+    </aside>
+  </div>
+</main>
+</div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/almacen-vr.js"></script>
+<script src="../js/voz.js" data-app="intranet"></script>
+</body>
+</html>

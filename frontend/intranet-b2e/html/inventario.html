@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventario | TecnoUnidos Intranet</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="inventario">
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+<div class="layout">
+<aside id="side" class="side"></aside>
+<div class="content">
+<div id="top" class="top"></div>
+<main id="main" tabindex="-1">
+<div class="ph"><div><h1 data-i18n="i_title">Inventario de productos</h1><p id="count"></p></div>
+  <a class="btn" href="producto.html">＋ <span data-i18n="n_new">Nuevo producto</span></a></div>
+<section class="panel">
+  <form id="sf" class="bar2" role="search">
+    <div class="search"><label for="q" class="sr" data-i18n="search">Buscar</label>
+      <input id="q" type="search" autocomplete="off" data-i18n-ph="i_ph" placeholder="Busca por descripción o lenguaje cotidiano...">
+      <button type="button" class="mic" data-for="q" data-mode="text" aria-pressed="false" aria-label="Buscar por voz (dictado)" title="Buscar por voz"><span aria-hidden="true">🎤</span></button>
+      <button type="submit" id="btnS" data-i18n="search">Buscar</button></div>
+    <label class="chk"><input type="checkbox" id="smart" checked><span data-i18n="i_smart">Búsqueda inteligente (IA)</span></label>
+  </form>
+  <div class="bar2">
+    <label class="sr" for="cat">Categoría</label><select id="cat"></select>
+    <label class="sr" for="sort">Ordenar por</label><select id="sort"></select>
+    <label class="chk"><input type="checkbox" id="low"><span data-i18n="i_low">Solo por reponer</span></label>
+  </div>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <div id="spin" class="spin-box" hidden><span class="spinner" aria-hidden="true"></span><span data-i18n="calc">Calculando similitud de coseno...</span></div>
+  <div id="tbl" class="tw"></div>
+</section>
+</main>
+</div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/inventario.js"></script>
+<script src="../js/voz.js" data-app="intranet"></script>
+</body>
+</html>

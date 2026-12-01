@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión | TecnoUnidos S.A.</title>
+  <link rel="stylesheet" href="../css/Styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+  <div id="siteHeader"></div>
+  <main id="main" class="auth" tabindex="-1">
+    <!-- IMAGEN DE FONDO: cambia la ruta dentro de url('...') por tu imagen (ej. img/login-fondo.jpg) -->
+    <section class="auth-art" style="--art:url('img/login-fondo.jpg')">
+      <h2 data-i18n="art_t">Tecnología y repuestos, a tu manera</h2>
+      <p data-i18n="art_s">Busca como hablas. Compra sin errores.</p>
+    </section>
+    <section class="auth-card">
+      <form id="loginForm" class="form" novalidate>
+        <h1 data-i18n="l_title">Bienvenido de nuevo</h1>
+        <p data-i18n="l_sub">Ingresa para revisar tu carrito y tus pedidos.</p>
+        <div class="field"><label for="email" data-i18n="f_email">Correo electrónico</label>
+          <div class="inp"><input id="email" type="email" data-v="email" required autocomplete="email"><span class="st"
+              aria-hidden="true"></span></div>
+          <small class="msg" role="alert"></small>
+        </div>
+        <div class="field"><label for="pw" data-i18n="f_pw">Contraseña</label>
+          <div class="inp"><input id="pw" type="password" required autocomplete="current-password"><span class="st"
+              aria-hidden="true"></span>
+            <button type="button" class="pwt" data-for="pw" aria-pressed="false" data-i18n="show">Mostrar</button>
+          </div>
+          <small class="msg" role="alert"></small>
+        </div>
+        <label class="chk"><input type="checkbox" id="rem"><span data-i18n="remember">Recordarme en este
+            equipo</span></label>
+        <button type="submit" class="btn block" data-i18n="enter">Ingresar</button>
+        <p class="note" data-i18n="demo">Cuenta de prueba: demo@tecnounidos.pe · Demo1234</p>
+        <p class="alt"><span data-i18n="noacc">¿No tienes cuenta?</span> <a href="register.html"
+            data-i18n="register">Registrarse</a></p>
+      </form>
+    </section>
+  </main>
+  <div id="siteFooter"></div>
+  <script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+<script src="../js/voz.js" data-app="portal"></script>
+</body>
+
+</html>

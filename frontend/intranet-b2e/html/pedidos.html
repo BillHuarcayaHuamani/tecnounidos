@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedidos | TecnoUnidos Intranet</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="pedidos">
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+<div class="layout">
+<aside id="side" class="side"></aside>
+<div class="content">
+<div id="top" class="top"></div>
+<main id="main" tabindex="-1">
+<div class="ph"><div><h1 data-i18n="o_title">Pedidos</h1><p id="count"></p></div></div>
+<section class="panel">
+  <div class="bar2"><label class="sr" for="fs">Estado</label><select id="fs"></select></div>
+  <p id="filt" class="note" hidden></p>
+  <div id="tbl" class="tw"></div>
+  <section id="det" class="panel" hidden aria-live="polite"></section>
+</section>
+</main>
+</div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/pedidos.js"></script>
+<script src="../js/voz.js" data-app="intranet"></script>
+</body>
+</html>

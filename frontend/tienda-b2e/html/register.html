@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta | TecnoUnidos S.A.</title>
+  <link rel="stylesheet" href="../css/Styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+  <div id="siteHeader"></div>
+  <main id="main" class="auth" tabindex="-1">
+    <!-- IMAGEN DE FONDO: cambia la ruta dentro de url('...') por tu imagen (ej. img/registro-fondo.jpg) -->
+    <section class="auth-art" style="--art:url('img/registro-fondo.jpg')">
+      <h2 data-i18n="art_t">Tecnología y repuestos, a tu manera</h2>
+      <p data-i18n="art_s">Busca como hablas. Compra sin errores.</p>
+    </section>
+    <section class="auth-card">
+      <form id="regForm" class="form" novalidate>
+        <h1 data-i18n="r_title">Crea tu cuenta</h1>
+        <p data-i18n="r_sub">Te toma menos de un minuto.</p>
+        <div class="fgrid">
+          <div class="field"><label for="nombres" data-i18n="f_names">Nombres</label>
+            <div class="inp"><input id="nombres" data-v="name" required autocomplete="given-name"><span class="st"
+                aria-hidden="true"></span></div><small class="msg" role="alert"></small>
+          </div>
+          <div class="field"><label for="apellidos" data-i18n="f_surn">Apellidos</label>
+            <div class="inp"><input id="apellidos" data-v="name" required autocomplete="family-name"><span class="st"
+                aria-hidden="true"></span></div><small class="msg" role="alert"></small>
+          </div>
+          <div class="field"><label for="dni" data-i18n="f_dni">DNI</label>
+            <div class="inp"><input id="dni" inputmode="numeric" maxlength="8" data-v="dni" required><span class="st"
+                aria-hidden="true"></span></div><small class="msg" role="alert"></small>
+          </div>
+          <div class="field"><label for="phone" data-i18n="f_phone">Celular</label>
+            <div class="inp"><input id="phone" type="tel" inputmode="numeric" maxlength="9" data-v="phone" required
+                autocomplete="tel"><span class="st" aria-hidden="true"></span></div><small class="msg"
+              role="alert"></small>
+          </div>
+          <div class="field wide"><label for="email" data-i18n="f_email">Correo electrónico</label>
+            <div class="inp"><input id="email" type="email" data-v="email" required autocomplete="email"><span
+                class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small>
+          </div>
+          <div class="field"><label for="pw" data-i18n="f_pw">Contraseña</label>
+            <div class="inp"><input id="pw" type="password" data-v="pw" required autocomplete="new-password"><span
+                class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small>
+            <div class="meter" aria-hidden="true"><i id="mBar"></i></div><small><span
+                data-i18n="s_lbl">Seguridad:</span> <b id="mTxt">–</b></small>
+          </div>
+          <div class="field"><label for="pw2" data-i18n="f_pw2">Repite la contraseña</label>
+            <div class="inp"><input id="pw2" type="password" data-v="match" data-match="#pw" required
+                autocomplete="new-password"><span class="st" aria-hidden="true"></span></div><small class="msg"
+              role="alert"></small>
+          </div>
+        </div>
+        <label class="chk"><input type="checkbox" id="terms"><span data-i18n="terms">Acepto los términos y
+            condiciones</span></label>
+        <small class="msg" id="termsMsg" role="alert"></small>
+        <button type="submit" class="btn block" data-i18n="create">Crear cuenta</button>
+        <p class="alt"><span data-i18n="haveacc">¿Ya tienes cuenta?</span> <a href="login.html"
+            data-i18n="login">Iniciar sesión</a></p>
+      </form>
+    </section>
+  </main>
+  <div id="siteFooter"></div>
+  <script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+<script src="../js/voz.js" data-app="portal"></script>
+</body>
+
+</html>

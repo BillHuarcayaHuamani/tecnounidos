@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi cuenta | TecnoUnidos S.A.</title>
+  <link rel="stylesheet" href="../css/Styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+  <div id="siteHeader"></div>
+  <main id="main" class="wrap" tabindex="-1">
+    <p id="demoNote" class="note" hidden data-i18n="a_demo">Estás viendo datos de demostración.</p>
+    <div class="acc">
+      <aside class="panel prof">
+        <!-- IMAGEN DE PERFIL: define la ruta en la constante AVATAR de account.js (vacío = iniciales) -->
+        <div class="avatar" id="avatar"></div>
+        <h1 id="pName"></h1>
+        <p id="pMail"></p>
+        <div class="stats">
+          <div><b id="sOrd">0</b><span data-i18n="orders">Pedidos</span></div>
+          <div><b id="sCart">0</b><span data-i18n="cart">Carrito</span></div>
+        </div>
+        <button id="btnOut" class="btn ghost block" data-i18n="logout">Cerrar sesión</button>
+      </aside>
+      <section class="panel" aria-labelledby="aT">
+        <div class="sechead">
+          <h2 id="aT" data-i18n="a_title">Mis datos</h2><button id="btnEdit" class="btn" data-i18n="edit">Editar
+            datos</button>
+        </div>
+        <dl id="view" class="dl"></dl>
+        <form id="editForm" novalidate hidden>
+          <p class="tip" data-i18n="a_tip"></p>
+          <p id="dictStatus" class="status" role="status" aria-live="polite"></p>
+          <div id="fields" class="fgrid"></div>
+          <div class="actions"><button type="submit" class="btn accent" data-i18n="save">Guardar cambios</button><button
+              type="button" id="btnCancel" class="btn ghost" data-i18n="cancel">Cancelar</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <div id="siteFooter"></div>
+  <script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+  <script src="../js/account.js"></script>
+<script src="../js/voz.js" data-app="portal"></script>
+</body>
+
+</html>

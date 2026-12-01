@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Producto | TecnoUnidos Intranet</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="producto">
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido principal</a>
+<div class="layout">
+<aside id="side" class="side"></aside>
+<div class="content">
+<div id="top" class="top"></div>
+<main id="main" tabindex="-1">
+<div class="ph"><div><h1 id="h1"></h1><p><a href="inventario.html" data-i18n="back">Volver al inventario</a></p></div></div>
+<section class="panel">
+  <p class="note" data-i18n="noDel">Los productos no se eliminan.</p>
+  <p class="tip" data-i18n="a_tip"></p>
+  <p id="dictStatus" class="status" role="status" aria-live="polite"></p>
+  <form id="pf" novalidate>
+    <div class="fgrid">
+      <div class="field"><label for="sku" data-i18n="f_sku">SKU</label><div class="inp"><input id="sku" readonly><span class="st" aria-hidden="true"></span></div><small class="msg"></small></div>
+      <div class="field"><label for="cat" data-i18n="f_cat">Categoría</label><div class="inp"><select id="cat"></select></div><small class="msg"></small></div>
+      <div class="field wide"><label for="name" data-i18n="f_name">Nombre del producto</label><div class="inp"><input id="name" data-v="name" required><span class="st" aria-hidden="true"></span><button type="button" class="mic" data-for="name" data-mode="text" aria-pressed="false" title="Dictar"><span aria-hidden="true">🎤</span></button></div><small class="msg" role="alert"></small></div>
+      <div class="field wide"><label for="desc" data-i18n="f_desc">Descripción</label><div class="inp"><textarea id="desc" rows="3" data-v="desc" required></textarea><span class="st" aria-hidden="true"></span><button type="button" class="mic" data-for="desc" data-mode="text" aria-pressed="false" title="Dictar"><span aria-hidden="true">🎤</span></button></div><small class="msg" role="alert"></small></div>
+      <div class="field"><label for="stock" data-i18n="f_stock">Stock actual</label><div class="inp"><input id="stock" inputmode="numeric" data-v="int" required><span class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small></div>
+      <div class="field"><label for="min" data-i18n="f_min">Stock mínimo</label><div class="inp"><input id="min" inputmode="numeric" data-v="int" required><span class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small></div>
+      <div class="field"><label for="price" data-i18n="f_price">Precio (S/)</label><div class="inp"><input id="price" inputmode="decimal" data-v="price" required><span class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small></div>
+      <div class="field"><label for="loc" data-i18n="f_loc">Ubicación en almacén</label><div class="inp"><input id="loc" data-v="loc" required><span class="st" aria-hidden="true"></span></div><small class="msg" role="alert"></small></div>
+      <div class="field"><label for="state" data-i18n="f_state">Estado</label><div class="inp"><select id="state"></select></div><small class="msg"></small></div>
+      <div class="field"><label for="img" data-i18n="f_img">Imagen</label>
+        <!-- IMAGEN DEL PRODUCTO: escribe solo el nombre del archivo; la carpeta se define en js/common.js (IMG_BASE) -->
+        <div class="inp"><input id="img" placeholder="ssd.jpg"><span class="st" aria-hidden="true"></span><img id="prev" class="prev" alt="Vista previa de la imagen" hidden></div><small class="msg"></small><small data-i18n="f_img_h"></small></div>
+    </div>
+    <button type="submit" class="btn accent" data-i18n="save">Guardar</button>
+    <a href="inventario.html" class="btn ghost" data-i18n="cancel">Cancelar</a>
+  </form>
+</section>
+</main>
+</div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/producto.js"></script>
+<script src="../js/voz.js" data-app="intranet"></script>
+</body>
+</html>
