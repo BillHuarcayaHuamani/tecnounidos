@@ -1,6 +1,6 @@
 # TecnoUnidos S.A. · Ecosistema digital B2E
 
-Proyecto final de **Interacción Hombre-Máquina** (UPC, 2026-II). Ecosistema para empleados con búsqueda semántica, accesibilidad universal (alto contraste, texto grande, quechua, dictado y comandos de voz, narración, vibración), **realidad aumentada** (portal) y **realidad virtual** (almacén 3D).
+Proyecto final de **Interacción Hombre-Máquina** (UTP, 2026-II). Ecosistema para empleados con búsqueda semántica, accesibilidad universal (alto contraste, texto grande, quechua, dictado y comandos de voz, narración, vibración), **realidad aumentada** (portal) y **realidad virtual** (almacén 3D).
 
 ## Arquitectura
 ```
